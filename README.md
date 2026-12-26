@@ -1,6 +1,6 @@
 # Abhinn Mishra
 
-Member of Technical Staff II at **Omnissa** (formerly VMware End-User Computing), working on **Workspace ONE Windows** and enterprise device management. Based in Bangalore, India.
+Member of Technical Staff II at **Vmamre Inc**, working on **Workspace ONE Windows** and enterprise device management. Based in Bangalore, India.
 
 I'm also a code maintainer at [TheAlgorithms](https://github.com/TheAlgorithms) for [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) and [TheAlgorithms/C-Sharp](https://github.com/TheAlgorithms/C-Sharp).
 
