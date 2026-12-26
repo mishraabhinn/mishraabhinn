@@ -1,15 +1,18 @@
-###  Hi there 👋
+# Abhinn Mishra
 
+Member of Technical Staff II at **Omnissa** (formerly VMware End-User Computing), working on **Workspace ONE Windows** and enterprise device management. Based in Bangalore, India.
 
-<!--
-**mishraabhinn/mishraabhinn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.-->
+I'm also a code maintainer at [TheAlgorithms](https://github.com/TheAlgorithms) for [TheAlgorithms/C-Plus-Plus](https://github.com/TheAlgorithms/C-Plus-Plus) and [TheAlgorithms/C-Sharp](https://github.com/TheAlgorithms/C-Sharp).
 
+## What I work with
 
+- **Languages:** C#, C++
+- **Platforms:** .NET, Windows, enterprise device management (MDM)
+- **Also:** Docker, REST APIs, system design, data structures and algorithms
 
-I do a lot of competitive programing. I am good at data structures and algorithms. My inclination is towards project architecture and design pattern.
+## Find me
 
-I am currently working in a product based company from past 1+ year. I am working on product which is based on xamarin technology dependent on multiple microservices through docker. I have developed/refactored rest api's and written unit test also. Here i am solo on projects, driving multiple projects single handedly and a core developer. I have deep knowledge of how to architecture the project and follow best coding practice. The language i am using here is c#.
-- 📫 How to reach me: <a href="https://mishraabhinn.github.io/Portfolio/Index.html">Portfolio</a>
-<!--- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Portfolio](https://mishraabhinn.github.io/Portfolio/)
+- [LinkedIn](https://www.linkedin.com/in/mishraabhinn)
+- [X](https://x.com/mishra_abhinn)
+- [Writing](https://mishra411.wordpress.com)
